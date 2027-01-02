@@ -1,4 +1,4 @@
-# Icons
+# Badges
 
 Tool badges shown on the profile page, kept here so the page does not depend on an icon CDN. Files ending in `-light` and `-dark` are for GitHub's light and dark themes.
 
