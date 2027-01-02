@@ -1,4 +1,34 @@
-<p><picture><source media="(max-width: 600px)" srcset="images/intro-narrow.svg"><source media="(prefers-color-scheme: dark)" srcset="images/intro-dark.svg"><img src="images/intro-light.svg" alt="Hi, I'm @phoenixSaket, aka Saket. Technical Lead in Philadelphia. I like building things, and this is where my own apps live: Mac apps and desktop widgets, built with Swift and SwiftUI. Android apps for phones and tablets, built with Kotlin and Jetpack Compose. Web apps, built with Angular and React. AI agents and assistants, including ones that run on your own computer with local models. Some are ready to download, and others are still taking shape." /></picture></p>
+<h3>
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/intro-01-dark.svg"><img src="images/intro-01-light.svg" width="264" alt="Hi, I'm @phoenixSaket," /></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/intro-02-dark.svg"><img src="images/intro-02-light.svg" width="111" alt="aka Saket" /></picture>
+</h3>
+
+<p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/intro-03-dark.svg"><img src="images/intro-03-light.svg" width="108" alt="Technical Lead" /></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/intro-04-dark.svg"><img src="images/intro-04-light.svg" width="112" alt="in Philadelphia." /></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/intro-05-dark.svg"><img src="images/intro-05-light.svg" width="145" alt="I like building things," /></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/intro-06-dark.svg"><img src="images/intro-06-light.svg" width="120" alt="and this is where" /></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/intro-07-dark.svg"><img src="images/intro-07-light.svg" width="130" alt="my own apps live:" /></picture>
+</p>
+
+<p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/intro-08-dark.svg"><img src="images/intro-08-light.svg" width="258" alt="Mac apps and desktop widgets," /></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/intro-09-dark.svg"><img src="images/intro-09-light.svg" width="197" alt="built with Swift and SwiftUI" /></picture><br>
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/intro-10-dark.svg"><img src="images/intro-10-light.svg" width="299" alt="Android apps for phones and tablets," /></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/intro-11-dark.svg"><img src="images/intro-11-light.svg" width="113" alt="built with Kotlin" /></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/intro-12-dark.svg"><img src="images/intro-12-light.svg" width="157" alt="and Jetpack Compose" /></picture><br>
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/intro-13-dark.svg"><img src="images/intro-13-light.svg" width="110" alt="Web apps," /></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/intro-14-dark.svg"><img src="images/intro-14-light.svg" width="202" alt="built with Angular and React" /></picture><br>
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/intro-15-dark.svg"><img src="images/intro-15-light.svg" width="209" alt="AI agents and assistants," /></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/intro-16-dark.svg"><img src="images/intro-16-light.svg" width="165" alt="including ones that run" /></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/intro-17-dark.svg"><img src="images/intro-17-light.svg" width="165" alt="on your own computer" /></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/intro-18-dark.svg"><img src="images/intro-18-light.svg" width="127" alt="with local models" /></picture>
+</p>
+
+<p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/intro-19-dark.svg"><img src="images/intro-19-light.svg" width="212" alt="Some are ready to download," /></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/intro-20-dark.svg"><img src="images/intro-20-light.svg" width="229" alt="and others are still taking shape." /></picture>
+</p>
 
 <p>
 <a href="https://phoenixsaket.github.io/resume/"><picture><source media="(prefers-color-scheme: dark)" srcset="images/link-resume-dark.svg"><img src="images/link-resume-light.svg" width="93" alt="Résumé" /></picture></a>
