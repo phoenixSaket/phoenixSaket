@@ -4,69 +4,69 @@
 
 <table>
   <tr>
-    <td align="center" width="150"><picture><source media="(prefers-color-scheme: dark)" srcset="icons/section-mobile-dark.svg"><img src="icons/section-mobile-light.svg" height="44" alt="" /></picture><br><b>Mobile</b></td>
+    <td align="center" width="150"><picture><source media="(prefers-color-scheme: dark)" srcset="icons/section-mobile-dark.svg"><img src="icons/section-mobile-light.svg" height="83" alt="Mobile" title="Mobile" /></picture></td>
     <td width="850">
-      <img src="icons/kotlin.svg" height="48" alt="Kotlin" title="Kotlin" />
-      <img src="icons/jetpackcompose.svg" height="48" alt="Jetpack Compose" title="Jetpack Compose" />
-      <img src="icons/android.svg" height="48" alt="Android" title="Android" />
-      <img src="icons/androidstudio.svg" height="48" alt="Android Studio" title="Android Studio" />
-      <img src="icons/react.svg" height="48" alt="React Native" title="React Native" />
-      <picture><source media="(prefers-color-scheme: dark)" srcset="icons/expo-dark.svg"><img src="icons/expo-light.svg" height="48" alt="Expo" title="Expo" /></picture>
-      <img src="icons/ionic.svg" height="48" alt="Ionic" title="Ionic" />
-      <img src="icons/capacitor.svg" height="48" alt="Capacitor" title="Capacitor" />
-      <img src="icons/java.svg" height="48" alt="Java" title="Java" />
+      <picture><source media="(prefers-color-scheme: dark)" srcset="icons/kotlin-dark.svg"><img src="icons/kotlin-light.svg" height="56" alt="Kotlin" title="Kotlin" /></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="icons/jetpackcompose-dark.svg"><img src="icons/jetpackcompose-light.svg" height="56" alt="Jetpack Compose" title="Jetpack Compose" /></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="icons/android-dark.svg"><img src="icons/android-light.svg" height="56" alt="Android" title="Android" /></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="icons/androidstudio-dark.svg"><img src="icons/androidstudio-light.svg" height="56" alt="Android Studio" title="Android Studio" /></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="icons/reactnative-dark.svg"><img src="icons/reactnative-light.svg" height="56" alt="React Native" title="React Native" /></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="icons/expo-dark.svg"><img src="icons/expo-light.svg" height="56" alt="Expo" title="Expo" /></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="icons/ionic-dark.svg"><img src="icons/ionic-light.svg" height="56" alt="Ionic" title="Ionic" /></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="icons/capacitor-dark.svg"><img src="icons/capacitor-light.svg" height="56" alt="Capacitor" title="Capacitor" /></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="icons/java-dark.svg"><img src="icons/java-light.svg" height="56" alt="Java" title="Java" /></picture>
     </td>
   </tr>
   <tr>
-    <td align="center" width="150"><picture><source media="(prefers-color-scheme: dark)" srcset="icons/section-desktop-dark.svg"><img src="icons/section-desktop-light.svg" height="44" alt="" /></picture><br><b>Desktop</b></td>
+    <td align="center" width="150"><picture><source media="(prefers-color-scheme: dark)" srcset="icons/section-desktop-dark.svg"><img src="icons/section-desktop-light.svg" height="83" alt="Desktop" title="Desktop" /></picture></td>
     <td width="850">
-      <img src="icons/swift.svg" height="48" alt="Swift and SwiftUI" title="Swift and SwiftUI" />
-      <img src="icons/xcode.svg" height="48" alt="Xcode" title="Xcode" />
-      <img src="icons/electron.svg" height="48" alt="Electron" title="Electron" />
-      <picture><source media="(prefers-color-scheme: dark)" srcset="icons/rust-dark.svg"><img src="icons/rust-light.svg" height="48" alt="Rust" title="Rust" /></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="icons/swift-dark.svg"><img src="icons/swift-light.svg" height="56" alt="Swift" title="Swift" /></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="icons/xcode-dark.svg"><img src="icons/xcode-light.svg" height="56" alt="Xcode" title="Xcode" /></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="icons/electron-dark.svg"><img src="icons/electron-light.svg" height="56" alt="Electron" title="Electron" /></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="icons/rust-dark.svg"><img src="icons/rust-light.svg" height="56" alt="Rust" title="Rust" /></picture>
     </td>
   </tr>
   <tr>
-    <td align="center" width="150"><picture><source media="(prefers-color-scheme: dark)" srcset="icons/section-web-dark.svg"><img src="icons/section-web-light.svg" height="44" alt="" /></picture><br><b>Web</b></td>
+    <td align="center" width="150"><picture><source media="(prefers-color-scheme: dark)" srcset="icons/section-web-dark.svg"><img src="icons/section-web-light.svg" height="83" alt="Web" title="Web" /></picture></td>
     <td width="850">
-      <img src="icons/angular.svg" height="48" alt="Angular" title="Angular" />
-      <img src="icons/react.svg" height="48" alt="React" title="React" />
-      <img src="icons/typescript.svg" height="48" alt="TypeScript" title="TypeScript" />
-      <img src="icons/javascript.svg" height="48" alt="JavaScript" title="JavaScript" />
-      <picture><source media="(prefers-color-scheme: dark)" srcset="icons/threejs-dark.svg"><img src="icons/threejs-light.svg" height="48" alt="Three.js" title="Three.js" /></picture>
-      <img src="icons/html5.svg" height="48" alt="HTML5" title="HTML5" />
-      <img src="icons/css3.svg" height="48" alt="CSS3" title="CSS3" />
+      <picture><source media="(prefers-color-scheme: dark)" srcset="icons/angular-dark.svg"><img src="icons/angular-light.svg" height="56" alt="Angular" title="Angular" /></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="icons/react-dark.svg"><img src="icons/react-light.svg" height="56" alt="React" title="React" /></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="icons/typescript-dark.svg"><img src="icons/typescript-light.svg" height="56" alt="TypeScript" title="TypeScript" /></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="icons/javascript-dark.svg"><img src="icons/javascript-light.svg" height="56" alt="JavaScript" title="JavaScript" /></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="icons/threejs-dark.svg"><img src="icons/threejs-light.svg" height="56" alt="Three.js" title="Three.js" /></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="icons/html5-dark.svg"><img src="icons/html5-light.svg" height="56" alt="HTML5" title="HTML5" /></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="icons/css3-dark.svg"><img src="icons/css3-light.svg" height="56" alt="CSS3" title="CSS3" /></picture>
     </td>
   </tr>
   <tr>
-    <td align="center" width="150"><picture><source media="(prefers-color-scheme: dark)" srcset="icons/section-backend-dark.svg"><img src="icons/section-backend-light.svg" height="44" alt="" /></picture><br><b>Backend and data</b></td>
+    <td align="center" width="150"><picture><source media="(prefers-color-scheme: dark)" srcset="icons/section-backend-dark.svg"><img src="icons/section-backend-light.svg" height="108" alt="Backend and data" title="Backend and data" /></picture></td>
     <td width="850">
-      <img src="icons/nodejs.svg" height="48" alt="Node.js" title="Node.js" />
-      <picture><source media="(prefers-color-scheme: dark)" srcset="icons/express-dark.svg"><img src="icons/express-light.svg" height="48" alt="Express" title="Express" /></picture>
-      <picture><source media="(prefers-color-scheme: dark)" srcset="icons/socketio-dark.svg"><img src="icons/socketio-light.svg" height="48" alt="Socket.IO" title="Socket.IO" /></picture>
-      <img src="icons/python.svg" height="48" alt="Python" title="Python" />
-      <img src="icons/fastapi.svg" height="48" alt="FastAPI" title="FastAPI" />
-      <img src="icons/supabase.svg" height="48" alt="Supabase" title="Supabase" />
-      <img src="icons/postgresql.svg" height="48" alt="PostgreSQL" title="PostgreSQL" />
-      <img src="icons/sqlite.svg" height="48" alt="SQLite" title="SQLite" />
+      <picture><source media="(prefers-color-scheme: dark)" srcset="icons/nodejs-dark.svg"><img src="icons/nodejs-light.svg" height="56" alt="Node.js" title="Node.js" /></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="icons/express-dark.svg"><img src="icons/express-light.svg" height="56" alt="Express" title="Express" /></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="icons/socketio-dark.svg"><img src="icons/socketio-light.svg" height="56" alt="Socket.IO" title="Socket.IO" /></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="icons/python-dark.svg"><img src="icons/python-light.svg" height="56" alt="Python" title="Python" /></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="icons/fastapi-dark.svg"><img src="icons/fastapi-light.svg" height="56" alt="FastAPI" title="FastAPI" /></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="icons/supabase-dark.svg"><img src="icons/supabase-light.svg" height="56" alt="Supabase" title="Supabase" /></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="icons/postgresql-dark.svg"><img src="icons/postgresql-light.svg" height="56" alt="PostgreSQL" title="PostgreSQL" /></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="icons/sqlite-dark.svg"><img src="icons/sqlite-light.svg" height="56" alt="SQLite" title="SQLite" /></picture>
     </td>
   </tr>
   <tr>
-    <td align="center" width="150"><picture><source media="(prefers-color-scheme: dark)" srcset="icons/section-ai-dark.svg"><img src="icons/section-ai-light.svg" height="44" alt="" /></picture><br><b>AI</b></td>
+    <td align="center" width="150"><picture><source media="(prefers-color-scheme: dark)" srcset="icons/section-ai-dark.svg"><img src="icons/section-ai-light.svg" height="83" alt="AI" title="AI" /></picture></td>
     <td width="850">
-      <picture><source media="(prefers-color-scheme: dark)" srcset="icons/ollama-dark.svg"><img src="icons/ollama-light.svg" height="48" alt="Ollama" title="Ollama" /></picture>
-      <img src="icons/gemini.svg" height="48" alt="Google Gemini" title="Google Gemini" />
-      <img src="icons/claudecode.svg" height="48" alt="Claude Code" title="Claude Code" />
+      <picture><source media="(prefers-color-scheme: dark)" srcset="icons/ollama-dark.svg"><img src="icons/ollama-light.svg" height="56" alt="Ollama" title="Ollama" /></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="icons/gemini-dark.svg"><img src="icons/gemini-light.svg" height="56" alt="Gemini" title="Gemini" /></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="icons/claudecode-dark.svg"><img src="icons/claudecode-light.svg" height="56" alt="Claude Code" title="Claude Code" /></picture>
     </td>
   </tr>
   <tr>
-    <td align="center" width="150"><picture><source media="(prefers-color-scheme: dark)" srcset="icons/section-tools-dark.svg"><img src="icons/section-tools-light.svg" height="44" alt="" /></picture><br><b>Tools and design</b></td>
+    <td align="center" width="150"><picture><source media="(prefers-color-scheme: dark)" srcset="icons/section-tools-dark.svg"><img src="icons/section-tools-light.svg" height="108" alt="Tools and design" title="Tools and design" /></picture></td>
     <td width="850">
-      <img src="icons/githubactions.svg" height="48" alt="GitHub Actions" title="GitHub Actions" />
-      <picture><source media="(prefers-color-scheme: dark)" srcset="icons/tailscale-dark.svg"><img src="icons/tailscale-light.svg" height="48" alt="Tailscale" title="Tailscale" /></picture>
-      <img src="icons/figma.svg" height="48" alt="Figma" title="Figma" />
-      <img src="icons/photoshop.svg" height="48" alt="Photoshop" title="Photoshop" />
-      <img src="icons/xd.svg" height="48" alt="Adobe XD" title="Adobe XD" />
+      <picture><source media="(prefers-color-scheme: dark)" srcset="icons/githubactions-dark.svg"><img src="icons/githubactions-light.svg" height="56" alt="GitHub Actions" title="GitHub Actions" /></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="icons/tailscale-dark.svg"><img src="icons/tailscale-light.svg" height="56" alt="Tailscale" title="Tailscale" /></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="icons/figma-dark.svg"><img src="icons/figma-light.svg" height="56" alt="Figma" title="Figma" /></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="icons/photoshop-dark.svg"><img src="icons/photoshop-light.svg" height="56" alt="Photoshop" title="Photoshop" /></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="icons/xd-dark.svg"><img src="icons/xd-light.svg" height="56" alt="Adobe XD" title="Adobe XD" /></picture>
     </td>
   </tr>
 </table>
