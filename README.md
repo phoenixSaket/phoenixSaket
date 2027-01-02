@@ -20,6 +20,15 @@
 <a href="https://phoenixsaket.github.io/lightcraft-android-releases/"><picture><source media="(prefers-color-scheme: dark)" srcset="images/app-lightcraft-dark.svg"><img src="images/app-lightcraft-light.svg" width="392" alt="LightCraft (Android tablets): Photo library. Unofficial port of the ArtCraft team's open-source app" /></picture></a>
 </p>
 
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="images/title-sites-dark.svg"><img src="images/title-sites-light.svg" width="182" alt="Product websites" /></picture></h3>
+
+<p>
+<a href="https://phoenixsaket.github.io/DroidExplorer-releases/"><picture><source media="(prefers-color-scheme: dark)" srcset="images/site-droid-explorer-dark.svg"><img src="images/site-droid-explorer-light.svg" width="392" alt="Droid Explorer website: phoenixsaket.github.io/DroidExplorer-releases" /></picture></a>
+<a href="https://phoenixsaket.github.io/inkstead-releases/"><picture><source media="(prefers-color-scheme: dark)" srcset="images/site-inkstead-dark.svg"><img src="images/site-inkstead-light.svg" width="392" alt="Inkstead website: phoenixsaket.github.io/inkstead-releases" /></picture></a>
+<a href="https://phoenixsaket.github.io/photocraft-android-releases/"><picture><source media="(prefers-color-scheme: dark)" srcset="images/site-photocraft-dark.svg"><img src="images/site-photocraft-light.svg" width="392" alt="PhotoCraft website: phoenixsaket.github.io/photocraft-android-releases" /></picture></a>
+<a href="https://phoenixsaket.github.io/lightcraft-android-releases/"><picture><source media="(prefers-color-scheme: dark)" srcset="images/site-lightcraft-dark.svg"><img src="images/site-lightcraft-light.svg" width="392" alt="LightCraft website: phoenixsaket.github.io/lightcraft-android-releases" /></picture></a>
+</p>
+
 <h3><picture><source media="(prefers-color-scheme: dark)" srcset="images/title-building-dark.svg"><img src="images/title-building-light.svg" width="139" alt="Also building" /></picture></h3>
 
 <p>
